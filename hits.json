@@ -314,6 +314,18 @@
    "live_top10_hit": true
   },
   {
+   "race_id": "202612041107",
+   "venue": "びわこ",
+   "rno": 7,
+   "combo": "4-1-2",
+   "payout": 5280,
+   "hit": true,
+   "model_rank": 16,
+   "prediction_phase": "morning",
+   "live_top10_rank": null,
+   "live_top10_hit": false
+  },
+  {
    "race_id": "202612041701",
    "venue": "宮島",
    "rno": 1,
@@ -396,6 +408,18 @@
    "prediction_phase": "morning",
    "live_top10_rank": null,
    "live_top10_hit": false
+  },
+  {
+   "race_id": "202612041708",
+   "venue": "宮島",
+   "rno": 8,
+   "combo": "3-2-4",
+   "payout": 5380,
+   "hit": true,
+   "model_rank": 19,
+   "prediction_phase": "morning",
+   "live_top10_rank": 9,
+   "live_top10_hit": true
   },
   {
    "race_id": "202612041801",
@@ -782,5 +806,5 @@
    "live_top10_hit": true
   }
  ],
- "updated": "13:25:48"
+ "updated": "13:32:16"
 }
