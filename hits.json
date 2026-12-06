@@ -2,6 +2,18 @@
  "date": "20261206",
  "items": [
   {
+   "race_id": "202612060201",
+   "venue": "戸田",
+   "rno": 1,
+   "combo": "4-3-5",
+   "payout": 2080,
+   "hit": true,
+   "model_rank": 18,
+   "prediction_phase": "morning",
+   "live_top10_rank": null,
+   "live_top10_hit": false
+  },
+  {
    "race_id": "202612060801",
    "venue": "常滑",
    "rno": 1,
@@ -192,7 +204,19 @@
    "prediction_phase": "morning",
    "live_top10_rank": null,
    "live_top10_hit": false
+  },
+  {
+   "race_id": "202612062201",
+   "venue": "福岡",
+   "rno": 1,
+   "combo": "6-2-3",
+   "payout": 30420,
+   "hit": false,
+   "model_rank": 52,
+   "prediction_phase": "morning",
+   "live_top10_rank": null,
+   "live_top10_hit": false
   }
  ],
- "updated": "10:50:26"
+ "updated": "10:55:28"
 }
