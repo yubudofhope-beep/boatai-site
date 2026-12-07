@@ -1,129 +1,255 @@
 {
- "date": "20261207",
+ "date": "20261208",
  "venues": [
   {
    "jcd": "03",
    "name": "江戸川",
    "races": [
     {
-     "race_id": "202612070301",
+     "race_id": "202612080301",
      "rno": 1,
      "deadline": "10:59",
      "honmei_lane": 1,
-     "honmei_prob": 0.4381,
+     "honmei_prob": 0.355,
      "flag": "mid",
-     "top1_combo": "1-3-2",
-     "top1_prob": 0.097
+     "top1_combo": "1-3-4",
+     "top1_prob": 0.0285
     },
     {
-     "race_id": "202612070302",
+     "race_id": "202612080302",
      "rno": 2,
      "deadline": "11:25",
-     "honmei_lane": 1,
-     "honmei_prob": 0.4064,
-     "flag": "mid",
-     "top1_combo": "1-2-5",
-     "top1_prob": 0.0618
+     "honmei_lane": 3,
+     "honmei_prob": 0.2905,
+     "flag": "rough",
+     "top1_combo": "3-5-4",
+     "top1_prob": 0.0424
     },
     {
-     "race_id": "202612070303",
+     "race_id": "202612080303",
      "rno": 3,
      "deadline": "11:51",
      "honmei_lane": 1,
-     "honmei_prob": 0.4102,
+     "honmei_prob": 0.335,
      "flag": "mid",
-     "top1_combo": "4-1-3",
-     "top1_prob": 0.0358
+     "top1_combo": "1-2-4",
+     "top1_prob": 0.036
     },
     {
-     "race_id": "202612070304",
+     "race_id": "202612080304",
      "rno": 4,
      "deadline": "12:17",
-     "honmei_lane": 2,
-     "honmei_prob": 0.4402,
+     "honmei_lane": 1,
+     "honmei_prob": 0.5348,
      "flag": "mid",
-     "top1_combo": "2-5-4",
-     "top1_prob": 0.0561
+     "top1_combo": "1-2-6",
+     "top1_prob": 0.072
     },
     {
-     "race_id": "202612070305",
+     "race_id": "202612080305",
      "rno": 5,
      "deadline": "12:43",
-     "honmei_lane": 4,
-     "honmei_prob": 0.3238,
-     "flag": "mid",
-     "top1_combo": "4-2-3",
-     "top1_prob": 0.0515
+     "honmei_lane": 1,
+     "honmei_prob": 0.6787,
+     "flag": "solid",
+     "top1_combo": "1-3-6",
+     "top1_prob": 0.0888
     },
     {
-     "race_id": "202612070306",
+     "race_id": "202612080306",
      "rno": 6,
      "deadline": "13:09",
-     "honmei_lane": 2,
-     "honmei_prob": 0.3316,
+     "honmei_lane": 1,
+     "honmei_prob": 0.4027,
      "flag": "mid",
-     "top1_combo": "2-1-4",
-     "top1_prob": 0.0525
+     "top1_combo": "1-2-4",
+     "top1_prob": 0.0734
     },
     {
-     "race_id": "202612070307",
+     "race_id": "202612080307",
      "rno": 7,
      "deadline": "13:35",
      "honmei_lane": 1,
-     "honmei_prob": 0.5465,
+     "honmei_prob": 0.4224,
      "flag": "mid",
-     "top1_combo": "1-5-3",
-     "top1_prob": 0.0861
+     "top1_combo": "1-2-5",
+     "top1_prob": 0.0612
     },
     {
-     "race_id": "202612070308",
+     "race_id": "202612080308",
      "rno": 8,
      "deadline": "14:02",
      "honmei_lane": 1,
-     "honmei_prob": 0.5705,
-     "flag": "solid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.0714
+     "honmei_prob": 0.3039,
+     "flag": "mid",
+     "top1_combo": "1-2-4",
+     "top1_prob": 0.0242
     },
     {
-     "race_id": "202612070309",
+     "race_id": "202612080309",
      "rno": 9,
      "deadline": "14:30",
      "honmei_lane": 1,
-     "honmei_prob": 0.5304,
+     "honmei_prob": 0.515,
      "flag": "mid",
-     "top1_combo": "1-3-5",
-     "top1_prob": 0.0676
+     "top1_combo": "1-3-2",
+     "top1_prob": 0.0914
     },
     {
-     "race_id": "202612070310",
+     "race_id": "202612080310",
      "rno": 10,
      "deadline": "14:59",
      "honmei_lane": 1,
-     "honmei_prob": 0.6489,
-     "flag": "solid",
-     "top1_combo": "1-2-5",
-     "top1_prob": 0.1004
+     "honmei_prob": 0.4911,
+     "flag": "mid",
+     "top1_combo": "1-4-3",
+     "top1_prob": 0.0562
     },
     {
-     "race_id": "202612070311",
+     "race_id": "202612080311",
      "rno": 11,
      "deadline": "15:29",
      "honmei_lane": 1,
-     "honmei_prob": 0.5922,
+     "honmei_prob": 0.6735,
      "flag": "solid",
-     "top1_combo": "1-3-2",
-     "top1_prob": 0.1068
+     "top1_combo": "1-2-3",
+     "top1_prob": 0.078
     },
     {
-     "race_id": "202612070312",
+     "race_id": "202612080312",
      "rno": 12,
      "deadline": "16:00",
      "honmei_lane": 1,
-     "honmei_prob": 0.6956,
+     "honmei_prob": 0.5055,
+     "flag": "mid",
+     "top1_combo": "1-2-5",
+     "top1_prob": 0.0484
+    }
+   ]
+  },
+  {
+   "jcd": "05",
+   "name": "多摩川",
+   "races": [
+    {
+     "race_id": "202612080501",
+     "rno": 1,
+     "deadline": "10:30",
+     "honmei_lane": 1,
+     "honmei_prob": 0.3652,
+     "flag": "mid",
+     "top1_combo": "1-2-4",
+     "top1_prob": 0.0743
+    },
+    {
+     "race_id": "202612080502",
+     "rno": 2,
+     "deadline": "10:57",
+     "honmei_lane": 1,
+     "honmei_prob": 0.3624,
+     "flag": "mid",
+     "top1_combo": "1-2-5",
+     "top1_prob": 0.0692
+    },
+    {
+     "race_id": "202612080503",
+     "rno": 3,
+     "deadline": "11:24",
+     "honmei_lane": 1,
+     "honmei_prob": 0.5872,
      "flag": "solid",
+     "top1_combo": "1-2-4",
+     "top1_prob": 0.0977
+    },
+    {
+     "race_id": "202612080504",
+     "rno": 4,
+     "deadline": "11:54",
+     "honmei_lane": 1,
+     "honmei_prob": 0.3485,
+     "flag": "mid",
+     "top1_combo": "1-3-5",
+     "top1_prob": 0.066
+    },
+    {
+     "race_id": "202612080505",
+     "rno": 5,
+     "deadline": "12:20",
+     "honmei_lane": 1,
+     "honmei_prob": 0.5148,
+     "flag": "mid",
      "top1_combo": "1-2-3",
-     "top1_prob": 0.084
+     "top1_prob": 0.1179
+    },
+    {
+     "race_id": "202612080506",
+     "rno": 6,
+     "deadline": "12:47",
+     "honmei_lane": 3,
+     "honmei_prob": 0.325,
+     "flag": "mid",
+     "top1_combo": "1-3-4",
+     "top1_prob": 0.0475
+    },
+    {
+     "race_id": "202612080507",
+     "rno": 7,
+     "deadline": "13:17",
+     "honmei_lane": 1,
+     "honmei_prob": 0.5089,
+     "flag": "mid",
+     "top1_combo": "1-4-3",
+     "top1_prob": 0.0668
+    },
+    {
+     "race_id": "202612080508",
+     "rno": 8,
+     "deadline": "13:43",
+     "honmei_lane": 1,
+     "honmei_prob": 0.6711,
+     "flag": "solid",
+     "top1_combo": "1-2-6",
+     "top1_prob": 0.0715
+    },
+    {
+     "race_id": "202612080509",
+     "rno": 9,
+     "deadline": "14:15",
+     "honmei_lane": 1,
+     "honmei_prob": 0.6487,
+     "flag": "solid",
+     "top1_combo": "1-5-6",
+     "top1_prob": 0.0616
+    },
+    {
+     "race_id": "202612080510",
+     "rno": 10,
+     "deadline": "14:47",
+     "honmei_lane": 1,
+     "honmei_prob": 0.6888,
+     "flag": "solid",
+     "top1_combo": "1-3-2",
+     "top1_prob": 0.0794
+    },
+    {
+     "race_id": "202612080511",
+     "rno": 11,
+     "deadline": "15:20",
+     "honmei_lane": 1,
+     "honmei_prob": 0.7416,
+     "flag": "solid",
+     "top1_combo": "1-2-4",
+     "top1_prob": 0.0618
+    },
+    {
+     "race_id": "202612080512",
+     "rno": 12,
+     "deadline": "15:48",
+     "honmei_lane": 1,
+     "honmei_prob": 0.6795,
+     "flag": "solid",
+     "top1_combo": "1-2-4",
+     "top1_prob": 0.1007
     }
    ]
   },
@@ -132,124 +258,124 @@
    "name": "蒲郡",
    "races": [
     {
-     "race_id": "202612070701",
+     "race_id": "202612080701",
      "rno": 1,
      "deadline": "15:24",
      "honmei_lane": 1,
-     "honmei_prob": 0.5032,
+     "honmei_prob": 0.4121,
      "flag": "mid",
-     "top1_combo": "1-2-4",
-     "top1_prob": 0.0524
+     "top1_combo": "1-4-3",
+     "top1_prob": 0.0386
     },
     {
-     "race_id": "202612070702",
+     "race_id": "202612080702",
      "rno": 2,
      "deadline": "15:55",
      "honmei_lane": 1,
-     "honmei_prob": 0.3701,
+     "honmei_prob": 0.4661,
      "flag": "mid",
-     "top1_combo": "1-3-4",
-     "top1_prob": 0.026
+     "top1_combo": "1-3-2",
+     "top1_prob": 0.0384
     },
     {
-     "race_id": "202612070703",
+     "race_id": "202612080703",
      "rno": 3,
      "deadline": "16:27",
      "honmei_lane": 1,
-     "honmei_prob": 0.4101,
+     "honmei_prob": 0.4045,
      "flag": "mid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.0284
+     "top1_combo": "1-5-4",
+     "top1_prob": 0.0326
     },
     {
-     "race_id": "202612070704",
+     "race_id": "202612080704",
      "rno": 4,
      "deadline": "16:52",
      "honmei_lane": 1,
-     "honmei_prob": 0.4162,
+     "honmei_prob": 0.4007,
      "flag": "mid",
-     "top1_combo": "1-5-2",
-     "top1_prob": 0.0297
+     "top1_combo": "1-2-6",
+     "top1_prob": 0.0432
     },
     {
-     "race_id": "202612070705",
+     "race_id": "202612080705",
      "rno": 5,
      "deadline": "17:19",
      "honmei_lane": 1,
-     "honmei_prob": 0.3473,
+     "honmei_prob": 0.4101,
      "flag": "mid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.0418
+     "top1_combo": "1-3-6",
+     "top1_prob": 0.0257
     },
     {
-     "race_id": "202612070706",
+     "race_id": "202612080706",
      "rno": 6,
      "deadline": "17:46",
      "honmei_lane": 1,
-     "honmei_prob": 0.3468,
+     "honmei_prob": 0.4227,
      "flag": "mid",
-     "top1_combo": "1-5-4",
-     "top1_prob": 0.0351
+     "top1_combo": "1-2-6",
+     "top1_prob": 0.0501
     },
     {
-     "race_id": "202612070707",
+     "race_id": "202612080707",
      "rno": 7,
      "deadline": "18:13",
      "honmei_lane": 1,
-     "honmei_prob": 0.3941,
-     "flag": "mid",
-     "top1_combo": "1-6-3",
-     "top1_prob": 0.0383
+     "honmei_prob": 0.6498,
+     "flag": "solid",
+     "top1_combo": "1-2-6",
+     "top1_prob": 0.0555
     },
     {
-     "race_id": "202612070708",
+     "race_id": "202612080708",
      "rno": 8,
      "deadline": "18:43",
      "honmei_lane": 1,
-     "honmei_prob": 0.4408,
+     "honmei_prob": 0.437,
      "flag": "mid",
-     "top1_combo": "1-3-2",
-     "top1_prob": 0.048
+     "top1_combo": "1-3-4",
+     "top1_prob": 0.0498
     },
     {
-     "race_id": "202612070709",
+     "race_id": "202612080709",
      "rno": 9,
      "deadline": "19:14",
      "honmei_lane": 1,
-     "honmei_prob": 0.4805,
+     "honmei_prob": 0.5146,
      "flag": "mid",
-     "top1_combo": "1-3-2",
-     "top1_prob": 0.0412
+     "top1_combo": "1-2-5",
+     "top1_prob": 0.0485
     },
     {
-     "race_id": "202612070710",
+     "race_id": "202612080710",
      "rno": 10,
      "deadline": "19:47",
      "honmei_lane": 1,
-     "honmei_prob": 0.4228,
-     "flag": "mid",
-     "top1_combo": "1-3-6",
-     "top1_prob": 0.0614
+     "honmei_prob": 0.5866,
+     "flag": "solid",
+     "top1_combo": "1-3-2",
+     "top1_prob": 0.0743
     },
     {
-     "race_id": "202612070711",
+     "race_id": "202612080711",
      "rno": 11,
      "deadline": "20:16",
      "honmei_lane": 1,
-     "honmei_prob": 0.5261,
-     "flag": "mid",
-     "top1_combo": "1-3-4",
-     "top1_prob": 0.0663
+     "honmei_prob": 0.6032,
+     "flag": "solid",
+     "top1_combo": "1-2-3",
+     "top1_prob": 0.0927
     },
     {
-     "race_id": "202612070712",
+     "race_id": "202612080712",
      "rno": 12,
      "deadline": "20:45",
      "honmei_lane": 1,
-     "honmei_prob": 0.7106,
+     "honmei_prob": 0.7528,
      "flag": "solid",
-     "top1_combo": "1-2-4",
-     "top1_prob": 0.074
+     "top1_combo": "1-3-4",
+     "top1_prob": 0.0797
     }
    ]
   },
@@ -258,124 +384,124 @@
    "name": "常滑",
    "races": [
     {
-     "race_id": "202612070801",
+     "race_id": "202612080801",
      "rno": 1,
-     "deadline": "10:19",
+     "deadline": "10:18",
      "honmei_lane": 1,
-     "honmei_prob": 0.6994,
+     "honmei_prob": 0.6407,
      "flag": "solid",
-     "top1_combo": "1-2-5",
-     "top1_prob": 0.0927
+     "top1_combo": "1-2-3",
+     "top1_prob": 0.0867
     },
     {
-     "race_id": "202612070802",
+     "race_id": "202612080802",
      "rno": 2,
-     "deadline": "10:49",
-     "honmei_lane": 4,
-     "honmei_prob": 0.261,
-     "flag": "rough",
-     "top1_combo": "4-5-3",
-     "top1_prob": 0.0377
-    },
-    {
-     "race_id": "202612070803",
-     "rno": 3,
-     "deadline": "11:17",
+     "deadline": "10:44",
      "honmei_lane": 1,
-     "honmei_prob": 0.4137,
+     "honmei_prob": 0.4014,
      "flag": "mid",
      "top1_combo": "1-2-6",
-     "top1_prob": 0.0549
+     "top1_prob": 0.0632
     },
     {
-     "race_id": "202612070804",
+     "race_id": "202612080803",
+     "rno": 3,
+     "deadline": "11:11",
+     "honmei_lane": 1,
+     "honmei_prob": 0.5036,
+     "flag": "mid",
+     "top1_combo": "1-2-6",
+     "top1_prob": 0.091
+    },
+    {
+     "race_id": "202612080804",
      "rno": 4,
-     "deadline": "11:49",
-     "honmei_lane": 3,
-     "honmei_prob": 0.5873,
+     "deadline": "11:40",
+     "honmei_lane": 1,
+     "honmei_prob": 0.6482,
      "flag": "solid",
-     "top1_combo": "3-1-4",
-     "top1_prob": 0.0684
+     "top1_combo": "1-4-2",
+     "top1_prob": 0.0656
     },
     {
-     "race_id": "202612070805",
+     "race_id": "202612080805",
      "rno": 5,
-     "deadline": "12:21",
+     "deadline": "12:10",
      "honmei_lane": 1,
-     "honmei_prob": 0.6012,
+     "honmei_prob": 0.5535,
      "flag": "solid",
-     "top1_combo": "1-5-6",
-     "top1_prob": 0.0921
+     "top1_combo": "1-2-6",
+     "top1_prob": 0.0613
     },
     {
-     "race_id": "202612070806",
+     "race_id": "202612080806",
      "rno": 6,
-     "deadline": "12:47",
+     "deadline": "12:41",
      "honmei_lane": 1,
-     "honmei_prob": 0.5834,
+     "honmei_prob": 0.7513,
+     "flag": "solid",
+     "top1_combo": "1-3-6",
+     "top1_prob": 0.1215
+    },
+    {
+     "race_id": "202612080807",
+     "rno": 7,
+     "deadline": "13:07",
+     "honmei_lane": 1,
+     "honmei_prob": 0.5361,
+     "flag": "mid",
+     "top1_combo": "1-2-6",
+     "top1_prob": 0.0739
+    },
+    {
+     "race_id": "202612080808",
+     "rno": 8,
+     "deadline": "13:33",
+     "honmei_lane": 1,
+     "honmei_prob": 0.5612,
+     "flag": "solid",
+     "top1_combo": "1-3-6",
+     "top1_prob": 0.0758
+    },
+    {
+     "race_id": "202612080809",
+     "rno": 9,
+     "deadline": "14:00",
+     "honmei_lane": 1,
+     "honmei_prob": 0.7112,
+     "flag": "solid",
+     "top1_combo": "1-2-5",
+     "top1_prob": 0.2068
+    },
+    {
+     "race_id": "202612080810",
+     "rno": 10,
+     "deadline": "14:34",
+     "honmei_lane": 1,
+     "honmei_prob": 0.6336,
+     "flag": "solid",
+     "top1_combo": "1-2-3",
+     "top1_prob": 0.0972
+    },
+    {
+     "race_id": "202612080811",
+     "rno": 11,
+     "deadline": "15:07",
+     "honmei_lane": 1,
+     "honmei_prob": 0.6742,
      "flag": "solid",
      "top1_combo": "1-2-4",
-     "top1_prob": 0.0538
+     "top1_prob": 0.1152
     },
     {
-     "race_id": "202612070807",
-     "rno": 7,
-     "deadline": "13:21",
-     "honmei_lane": 1,
-     "honmei_prob": 0.4287,
-     "flag": "mid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.0575
-    },
-    {
-     "race_id": "202612070808",
-     "rno": 8,
-     "deadline": "13:48",
-     "honmei_lane": 1,
-     "honmei_prob": 0.5387,
-     "flag": "mid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.1349
-    },
-    {
-     "race_id": "202612070809",
-     "rno": 9,
-     "deadline": "14:18",
-     "honmei_lane": 1,
-     "honmei_prob": 0.6433,
-     "flag": "solid",
-     "top1_combo": "1-3-2",
-     "top1_prob": 0.126
-    },
-    {
-     "race_id": "202612070810",
-     "rno": 10,
-     "deadline": "14:50",
-     "honmei_lane": 1,
-     "honmei_prob": 0.6747,
-     "flag": "solid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.1103
-    },
-    {
-     "race_id": "202612070811",
-     "rno": 11,
-     "deadline": "15:22",
-     "honmei_lane": 1,
-     "honmei_prob": 0.6287,
-     "flag": "solid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.072
-    },
-    {
-     "race_id": "202612070812",
+     "race_id": "202612080812",
      "rno": 12,
      "deadline": "15:50",
      "honmei_lane": 1,
-     "honmei_prob": 0.7473,
+     "honmei_prob": 0.7878,
      "flag": "solid",
-     "top1_combo": "1-4-3",
-     "top1_prob": 0.0942
+     "top1_combo": "1-4-2",
+     "top1_prob": 0.0684
     }
    ]
   },
@@ -384,250 +510,250 @@
    "name": "三国",
    "races": [
     {
-     "race_id": "202612071001",
+     "race_id": "202612081001",
      "rno": 1,
      "deadline": "08:47",
      "honmei_lane": 1,
-     "honmei_prob": 0.6625,
+     "honmei_prob": 0.7423,
      "flag": "solid",
      "top1_combo": "1-2-3",
-     "top1_prob": 0.1701
+     "top1_prob": 0.1101
     },
     {
-     "race_id": "202612071002",
+     "race_id": "202612081002",
      "rno": 2,
      "deadline": "09:13",
-     "honmei_lane": 1,
-     "honmei_prob": 0.5219,
+     "honmei_lane": 2,
+     "honmei_prob": 0.3686,
      "flag": "mid",
      "top1_combo": "1-2-3",
-     "top1_prob": 0.1137
+     "top1_prob": 0.0422
     },
     {
-     "race_id": "202612071003",
+     "race_id": "202612081003",
      "rno": 3,
      "deadline": "09:39",
      "honmei_lane": 1,
-     "honmei_prob": 0.7177,
-     "flag": "solid",
-     "top1_combo": "1-3-4",
-     "top1_prob": 0.0686
+     "honmei_prob": 0.4806,
+     "flag": "mid",
+     "top1_combo": "1-2-3",
+     "top1_prob": 0.0587
     },
     {
-     "race_id": "202612071004",
+     "race_id": "202612081004",
      "rno": 4,
      "deadline": "10:05",
      "honmei_lane": 1,
-     "honmei_prob": 0.6241,
-     "flag": "solid",
-     "top1_combo": "1-3-5",
-     "top1_prob": 0.0923
+     "honmei_prob": 0.5333,
+     "flag": "mid",
+     "top1_combo": "1-4-2",
+     "top1_prob": 0.0898
     },
     {
-     "race_id": "202612071005",
+     "race_id": "202612081005",
      "rno": 5,
-     "deadline": "10:33",
-     "honmei_lane": 4,
-     "honmei_prob": 0.3771,
-     "flag": "mid",
-     "top1_combo": "4-2-5",
-     "top1_prob": 0.0489
+     "deadline": "10:35",
+     "honmei_lane": 1,
+     "honmei_prob": 0.6524,
+     "flag": "solid",
+     "top1_combo": "1-4-5",
+     "top1_prob": 0.0608
     },
     {
-     "race_id": "202612071006",
+     "race_id": "202612081006",
      "rno": 6,
-     "deadline": "11:03",
+     "deadline": "11:04",
      "honmei_lane": 1,
-     "honmei_prob": 0.4123,
-     "flag": "mid",
+     "honmei_prob": 0.2588,
+     "flag": "rough",
      "top1_combo": "1-3-6",
-     "top1_prob": 0.0534
+     "top1_prob": 0.0269
     },
     {
-     "race_id": "202612071007",
+     "race_id": "202612081007",
      "rno": 7,
-     "deadline": "11:31",
+     "deadline": "11:32",
      "honmei_lane": 1,
-     "honmei_prob": 0.3601,
+     "honmei_prob": 0.3412,
      "flag": "mid",
      "top1_combo": "1-2-3",
-     "top1_prob": 0.046
+     "top1_prob": 0.0842
     },
     {
-     "race_id": "202612071008",
+     "race_id": "202612081008",
      "rno": 8,
-     "deadline": "12:02",
-     "honmei_lane": 1,
-     "honmei_prob": 0.7455,
-     "flag": "solid",
-     "top1_combo": "1-3-6",
-     "top1_prob": 0.1504
+     "deadline": "12:03",
+     "honmei_lane": 2,
+     "honmei_prob": 0.3297,
+     "flag": "mid",
+     "top1_combo": "2-4-3",
+     "top1_prob": 0.035
     },
     {
-     "race_id": "202612071009",
+     "race_id": "202612081009",
      "rno": 9,
      "deadline": "12:38",
      "honmei_lane": 3,
-     "honmei_prob": 0.3858,
+     "honmei_prob": 0.3133,
      "flag": "mid",
-     "top1_combo": "1-3-4",
-     "top1_prob": 0.0732
+     "top1_combo": "3-2-6",
+     "top1_prob": 0.0385
     },
     {
-     "race_id": "202612071010",
+     "race_id": "202612081010",
      "rno": 10,
-     "deadline": "13:17",
+     "deadline": "13:12",
      "honmei_lane": 1,
-     "honmei_prob": 0.5025,
+     "honmei_prob": 0.4708,
      "flag": "mid",
-     "top1_combo": "1-4-5",
-     "top1_prob": 0.0451
+     "top1_combo": "1-2-3",
+     "top1_prob": 0.093
     },
     {
-     "race_id": "202612071011",
+     "race_id": "202612081011",
      "rno": 11,
-     "deadline": "13:50",
+     "deadline": "13:48",
      "honmei_lane": 1,
-     "honmei_prob": 0.6382,
+     "honmei_prob": 0.5641,
      "flag": "solid",
-     "top1_combo": "1-3-4",
-     "top1_prob": 0.0857
+     "top1_combo": "1-2-5",
+     "top1_prob": 0.0649
     },
     {
-     "race_id": "202612071012",
+     "race_id": "202612081012",
      "rno": 12,
-     "deadline": "14:26",
+     "deadline": "14:27",
      "honmei_lane": 1,
-     "honmei_prob": 0.7959,
+     "honmei_prob": 0.8132,
      "flag": "solid",
      "top1_combo": "1-2-3",
-     "top1_prob": 0.1533
+     "top1_prob": 0.1104
     }
    ]
   },
   {
-   "jcd": "11",
-   "name": "びわこ",
+   "jcd": "13",
+   "name": "尼崎",
    "races": [
     {
-     "race_id": "202612071101",
+     "race_id": "202612081301",
      "rno": 1,
-     "deadline": "10:28",
+     "deadline": "10:33",
+     "honmei_lane": 3,
+     "honmei_prob": 0.3412,
+     "flag": "mid",
+     "top1_combo": "1-3-2",
+     "top1_prob": 0.0703
+    },
+    {
+     "race_id": "202612081302",
+     "rno": 2,
+     "deadline": "11:02",
      "honmei_lane": 1,
-     "honmei_prob": 0.6336,
+     "honmei_prob": 0.2816,
+     "flag": "rough",
+     "top1_combo": "1-5-3",
+     "top1_prob": 0.0374
+    },
+    {
+     "race_id": "202612081303",
+     "rno": 3,
+     "deadline": "11:29",
+     "honmei_lane": 1,
+     "honmei_prob": 0.4894,
+     "flag": "mid",
+     "top1_combo": "1-3-2",
+     "top1_prob": 0.1532
+    },
+    {
+     "race_id": "202612081304",
+     "rno": 4,
+     "deadline": "12:00",
+     "honmei_lane": 1,
+     "honmei_prob": 0.6869,
      "flag": "solid",
      "top1_combo": "1-2-3",
-     "top1_prob": 0.13
+     "top1_prob": 0.0724
     },
     {
-     "race_id": "202612071102",
-     "rno": 2,
-     "deadline": "10:57",
+     "race_id": "202612081305",
+     "rno": 5,
+     "deadline": "12:26",
      "honmei_lane": 1,
-     "honmei_prob": 0.5123,
-     "flag": "mid",
-     "top1_combo": "1-4-5",
-     "top1_prob": 0.0671
-    },
-    {
-     "race_id": "202612071103",
-     "rno": 3,
-     "deadline": "11:28",
-     "honmei_lane": 1,
-     "honmei_prob": 0.5113,
-     "flag": "mid",
+     "honmei_prob": 0.7661,
+     "flag": "solid",
      "top1_combo": "1-2-3",
-     "top1_prob": 0.095
+     "top1_prob": 0.1717
     },
     {
-     "race_id": "202612071104",
-     "rno": 4,
-     "deadline": "11:53",
+     "race_id": "202612081306",
+     "rno": 6,
+     "deadline": "12:56",
      "honmei_lane": 1,
-     "honmei_prob": 0.6367,
+     "honmei_prob": 0.6636,
      "flag": "solid",
      "top1_combo": "1-4-2",
-     "top1_prob": 0.1241
+     "top1_prob": 0.127
     },
     {
-     "race_id": "202612071105",
-     "rno": 5,
-     "deadline": "12:24",
+     "race_id": "202612081307",
+     "rno": 7,
+     "deadline": "13:24",
+     "honmei_lane": 2,
+     "honmei_prob": 0.36,
+     "flag": "mid",
+     "top1_combo": "2-3-4",
+     "top1_prob": 0.0673
+    },
+    {
+     "race_id": "202612081308",
+     "rno": 8,
+     "deadline": "13:56",
      "honmei_lane": 1,
-     "honmei_prob": 0.783,
+     "honmei_prob": 0.4344,
+     "flag": "mid",
+     "top1_combo": "1-3-5",
+     "top1_prob": 0.0925
+    },
+    {
+     "race_id": "202612081309",
+     "rno": 9,
+     "deadline": "14:25",
+     "honmei_lane": 1,
+     "honmei_prob": 0.7061,
      "flag": "solid",
      "top1_combo": "1-5-2",
-     "top1_prob": 0.1194
+     "top1_prob": 0.131
     },
     {
-     "race_id": "202612071106",
-     "rno": 6,
-     "deadline": "12:51",
-     "honmei_lane": 1,
-     "honmei_prob": 0.7495,
-     "flag": "solid",
-     "top1_combo": "1-2-4",
-     "top1_prob": 0.0811
-    },
-    {
-     "race_id": "202612071107",
-     "rno": 7,
-     "deadline": "13:25",
-     "honmei_lane": 1,
-     "honmei_prob": 0.4007,
-     "flag": "mid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.1161
-    },
-    {
-     "race_id": "202612071108",
-     "rno": 8,
-     "deadline": "13:54",
-     "honmei_lane": 1,
-     "honmei_prob": 0.676,
-     "flag": "solid",
-     "top1_combo": "1-2-5",
-     "top1_prob": 0.1593
-    },
-    {
-     "race_id": "202612071109",
-     "rno": 9,
-     "deadline": "14:28",
-     "honmei_lane": 1,
-     "honmei_prob": 0.8033,
-     "flag": "solid",
-     "top1_combo": "1-2-5",
-     "top1_prob": 0.1671
-    },
-    {
-     "race_id": "202612071110",
+     "race_id": "202612081310",
      "rno": 10,
-     "deadline": "15:02",
+     "deadline": "14:57",
      "honmei_lane": 1,
-     "honmei_prob": 0.5301,
-     "flag": "mid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.1528
-    },
-    {
-     "race_id": "202612071111",
-     "rno": 11,
-     "deadline": "15:32",
-     "honmei_lane": 1,
-     "honmei_prob": 0.7365,
+     "honmei_prob": 0.6579,
      "flag": "solid",
      "top1_combo": "1-2-4",
-     "top1_prob": 0.1383
+     "top1_prob": 0.093
     },
     {
-     "race_id": "202612071112",
-     "rno": 12,
-     "deadline": "16:04",
+     "race_id": "202612081311",
+     "rno": 11,
+     "deadline": "15:36",
      "honmei_lane": 1,
-     "honmei_prob": 0.7459,
+     "honmei_prob": 0.6843,
+     "flag": "solid",
+     "top1_combo": "1-3-2",
+     "top1_prob": 0.0784
+    },
+    {
+     "race_id": "202612081312",
+     "rno": 12,
+     "deadline": "16:12",
+     "honmei_lane": 1,
+     "honmei_prob": 0.7398,
      "flag": "solid",
      "top1_combo": "1-3-4",
-     "top1_prob": 0.0856
+     "top1_prob": 0.0663
     }
    ]
   },
@@ -636,124 +762,124 @@
    "name": "鳴門",
    "races": [
     {
-     "race_id": "202612071401",
+     "race_id": "202612081401",
      "rno": 1,
      "deadline": "08:35",
      "honmei_lane": 1,
-     "honmei_prob": 0.7193,
+     "honmei_prob": 0.6784,
      "flag": "solid",
-     "top1_combo": "1-4-6",
-     "top1_prob": 0.0712
+     "top1_combo": "1-2-3",
+     "top1_prob": 0.0978
     },
     {
-     "race_id": "202612071402",
+     "race_id": "202612081402",
      "rno": 2,
      "deadline": "09:01",
      "honmei_lane": 1,
-     "honmei_prob": 0.4423,
+     "honmei_prob": 0.5464,
      "flag": "mid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.0572
+     "top1_combo": "1-3-6",
+     "top1_prob": 0.0872
     },
     {
-     "race_id": "202612071403",
+     "race_id": "202612081403",
      "rno": 3,
      "deadline": "09:27",
-     "honmei_lane": 1,
-     "honmei_prob": 0.5313,
+     "honmei_lane": 3,
+     "honmei_prob": 0.3798,
      "flag": "mid",
-     "top1_combo": "1-2-5",
-     "top1_prob": 0.0692
+     "top1_combo": "3-2-5",
+     "top1_prob": 0.0396
     },
     {
-     "race_id": "202612071404",
+     "race_id": "202612081404",
      "rno": 4,
      "deadline": "09:53",
      "honmei_lane": 1,
-     "honmei_prob": 0.6756,
-     "flag": "solid",
+     "honmei_prob": 0.4058,
+     "flag": "mid",
      "top1_combo": "1-2-6",
-     "top1_prob": 0.0666
+     "top1_prob": 0.0402
     },
     {
-     "race_id": "202612071405",
+     "race_id": "202612081405",
      "rno": 5,
-     "deadline": "10:22",
+     "deadline": "10:21",
      "honmei_lane": 1,
-     "honmei_prob": 0.5481,
+     "honmei_prob": 0.3897,
      "flag": "mid",
-     "top1_combo": "1-4-6",
-     "top1_prob": 0.0628
+     "top1_combo": "1-2-6",
+     "top1_prob": 0.0292
     },
     {
-     "race_id": "202612071406",
+     "race_id": "202612081406",
      "rno": 6,
-     "deadline": "10:51",
+     "deadline": "10:50",
      "honmei_lane": 1,
-     "honmei_prob": 0.5178,
+     "honmei_prob": 0.4016,
      "flag": "mid",
-     "top1_combo": "1-5-2",
-     "top1_prob": 0.0624
+     "top1_combo": "1-2-6",
+     "top1_prob": 0.0509
     },
     {
-     "race_id": "202612071407",
+     "race_id": "202612081407",
      "rno": 7,
-     "deadline": "11:21",
+     "deadline": "11:20",
      "honmei_lane": 1,
-     "honmei_prob": 0.4096,
+     "honmei_prob": 0.3002,
      "flag": "mid",
-     "top1_combo": "1-2-5",
-     "top1_prob": 0.0466
+     "top1_combo": "2-1-5",
+     "top1_prob": 0.052
     },
     {
-     "race_id": "202612071408",
+     "race_id": "202612081408",
      "rno": 8,
-     "deadline": "11:55",
+     "deadline": "11:56",
      "honmei_lane": 1,
-     "honmei_prob": 0.3804,
+     "honmei_prob": 0.366,
      "flag": "mid",
-     "top1_combo": "1-3-2",
-     "top1_prob": 0.05
+     "top1_combo": "1-3-6",
+     "top1_prob": 0.0489
     },
     {
-     "race_id": "202612071409",
+     "race_id": "202612081409",
      "rno": 9,
-     "deadline": "12:29",
-     "honmei_lane": 2,
-     "honmei_prob": 0.322,
-     "flag": "mid",
-     "top1_combo": "3-2-4",
-     "top1_prob": 0.0542
-    },
-    {
-     "race_id": "202612071410",
-     "rno": 10,
-     "deadline": "13:00",
+     "deadline": "12:28",
      "honmei_lane": 1,
-     "honmei_prob": 0.4179,
-     "flag": "mid",
-     "top1_combo": "1-3-5",
-     "top1_prob": 0.0483
-    },
-    {
-     "race_id": "202612071411",
-     "rno": 11,
-     "deadline": "13:31",
-     "honmei_lane": 1,
-     "honmei_prob": 0.6224,
+     "honmei_prob": 0.5679,
      "flag": "solid",
      "top1_combo": "1-2-3",
-     "top1_prob": 0.089
+     "top1_prob": 0.0749
     },
     {
-     "race_id": "202612071412",
-     "rno": 12,
-     "deadline": "14:10",
+     "race_id": "202612081410",
+     "rno": 10,
+     "deadline": "13:01",
      "honmei_lane": 1,
-     "honmei_prob": 0.7104,
+     "honmei_prob": 0.5523,
      "flag": "solid",
-     "top1_combo": "1-2-4",
-     "top1_prob": 0.0634
+     "top1_combo": "1-3-2",
+     "top1_prob": 0.059
+    },
+    {
+     "race_id": "202612081411",
+     "rno": 11,
+     "deadline": "13:38",
+     "honmei_lane": 1,
+     "honmei_prob": 0.6976,
+     "flag": "solid",
+     "top1_combo": "1-2-3",
+     "top1_prob": 0.1063
+    },
+    {
+     "race_id": "202612081412",
+     "rno": 12,
+     "deadline": "14:19",
+     "honmei_lane": 1,
+     "honmei_prob": 0.6476,
+     "flag": "solid",
+     "top1_combo": "1-2-3",
+     "top1_prob": 0.1396
     }
    ]
   },
@@ -762,250 +888,124 @@
    "name": "丸亀",
    "races": [
     {
-     "race_id": "202612071501",
+     "race_id": "202612081501",
      "rno": 1,
-     "deadline": "15:19",
+     "deadline": "15:21",
      "honmei_lane": 1,
-     "honmei_prob": 0.4773,
-     "flag": "mid",
-     "top1_combo": "1-3-4",
-     "top1_prob": 0.0553
+     "honmei_prob": 0.6205,
+     "flag": "solid",
+     "top1_combo": "1-2-3",
+     "top1_prob": 0.0959
     },
     {
-     "race_id": "202612071502",
+     "race_id": "202612081502",
      "rno": 2,
-     "deadline": "15:42",
+     "deadline": "15:45",
      "honmei_lane": 1,
-     "honmei_prob": 0.4652,
-     "flag": "mid",
-     "top1_combo": "1-3-6",
-     "top1_prob": 0.0552
-    },
-    {
-     "race_id": "202612071503",
-     "rno": 3,
-     "deadline": "16:06",
-     "honmei_lane": 2,
-     "honmei_prob": 0.4075,
-     "flag": "mid",
-     "top1_combo": "1-2-5",
-     "top1_prob": 0.0703
-    },
-    {
-     "race_id": "202612071504",
-     "rno": 4,
-     "deadline": "16:35",
-     "honmei_lane": 2,
-     "honmei_prob": 0.3615,
-     "flag": "mid",
-     "top1_combo": "2-4-6",
-     "top1_prob": 0.0876
-    },
-    {
-     "race_id": "202612071505",
-     "rno": 5,
-     "deadline": "17:01",
-     "honmei_lane": 4,
-     "honmei_prob": 0.3121,
-     "flag": "mid",
-     "top1_combo": "3-4-6",
-     "top1_prob": 0.0492
-    },
-    {
-     "race_id": "202612071506",
-     "rno": 6,
-     "deadline": "17:28",
-     "honmei_lane": 1,
-     "honmei_prob": 0.4899,
+     "honmei_prob": 0.4807,
      "flag": "mid",
      "top1_combo": "1-4-5",
-     "top1_prob": 0.1018
+     "top1_prob": 0.0762
     },
     {
-     "race_id": "202612071507",
-     "rno": 7,
-     "deadline": "17:55",
-     "honmei_lane": 1,
-     "honmei_prob": 0.481,
-     "flag": "mid",
-     "top1_combo": "1-3-5",
-     "top1_prob": 0.0716
-    },
-    {
-     "race_id": "202612071508",
-     "rno": 8,
-     "deadline": "18:23",
-     "honmei_lane": 1,
-     "honmei_prob": 0.6156,
-     "flag": "solid",
-     "top1_combo": "1-2-4",
-     "top1_prob": 0.144
-    },
-    {
-     "race_id": "202612071509",
-     "rno": 9,
-     "deadline": "18:54",
-     "honmei_lane": 1,
-     "honmei_prob": 0.6698,
-     "flag": "solid",
-     "top1_combo": "1-3-5",
-     "top1_prob": 0.0602
-    },
-    {
-     "race_id": "202612071510",
-     "rno": 10,
-     "deadline": "19:25",
-     "honmei_lane": 1,
-     "honmei_prob": 0.6583,
-     "flag": "solid",
-     "top1_combo": "1-2-6",
-     "top1_prob": 0.1432
-    },
-    {
-     "race_id": "202612071511",
-     "rno": 11,
-     "deadline": "19:58",
-     "honmei_lane": 1,
-     "honmei_prob": 0.7387,
-     "flag": "solid",
-     "top1_combo": "1-3-6",
-     "top1_prob": 0.0788
-    },
-    {
-     "race_id": "202612071512",
-     "rno": 12,
-     "deadline": "20:30",
-     "honmei_lane": 1,
-     "honmei_prob": 0.7484,
-     "flag": "solid",
-     "top1_combo": "1-2-6",
-     "top1_prob": 0.1174
-    }
-   ]
-  },
-  {
-   "jcd": "17",
-   "name": "宮島",
-   "races": [
-    {
-     "race_id": "202612071701",
-     "rno": 1,
-     "deadline": "10:17",
-     "honmei_lane": 1,
-     "honmei_prob": 0.7077,
-     "flag": "solid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.1334
-    },
-    {
-     "race_id": "202612071702",
-     "rno": 2,
-     "deadline": "10:44",
-     "honmei_lane": 1,
-     "honmei_prob": 0.6681,
-     "flag": "solid",
-     "top1_combo": "1-2-4",
-     "top1_prob": 0.0704
-    },
-    {
-     "race_id": "202612071703",
+     "race_id": "202612081503",
      "rno": 3,
-     "deadline": "11:10",
+     "deadline": "16:09",
      "honmei_lane": 1,
-     "honmei_prob": 0.6551,
-     "flag": "solid",
-     "top1_combo": "1-2-6",
-     "top1_prob": 0.111
-    },
-    {
-     "race_id": "202612071704",
-     "rno": 4,
-     "deadline": "11:34",
-     "honmei_lane": 1,
-     "honmei_prob": 0.4331,
+     "honmei_prob": 0.3796,
      "flag": "mid",
-     "top1_combo": "1-5-4",
-     "top1_prob": 0.0511
+     "top1_combo": "1-4-6",
+     "top1_prob": 0.0437
     },
     {
-     "race_id": "202612071705",
+     "race_id": "202612081504",
+     "rno": 4,
+     "deadline": "16:43",
+     "honmei_lane": 1,
+     "honmei_prob": 0.3589,
+     "flag": "mid",
+     "top1_combo": "1-5-6",
+     "top1_prob": 0.0584
+    },
+    {
+     "race_id": "202612081505",
      "rno": 5,
-     "deadline": "12:00",
+     "deadline": "17:10",
      "honmei_lane": 1,
-     "honmei_prob": 0.7014,
-     "flag": "solid",
-     "top1_combo": "1-3-2",
-     "top1_prob": 0.1149
+     "honmei_prob": 0.4975,
+     "flag": "mid",
+     "top1_combo": "1-2-6",
+     "top1_prob": 0.0734
     },
     {
-     "race_id": "202612071706",
+     "race_id": "202612081506",
      "rno": 6,
-     "deadline": "12:27",
+     "deadline": "17:37",
      "honmei_lane": 1,
-     "honmei_prob": 0.6793,
-     "flag": "solid",
-     "top1_combo": "1-3-6",
-     "top1_prob": 0.0973
+     "honmei_prob": 0.434,
+     "flag": "mid",
+     "top1_combo": "1-2-6",
+     "top1_prob": 0.0542
     },
     {
-     "race_id": "202612071707",
+     "race_id": "202612081507",
      "rno": 7,
-     "deadline": "12:55",
+     "deadline": "18:04",
      "honmei_lane": 1,
-     "honmei_prob": 0.8544,
-     "flag": "solid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.2249
-    },
-    {
-     "race_id": "202612071708",
-     "rno": 8,
-     "deadline": "13:29",
-     "honmei_lane": 1,
-     "honmei_prob": 0.7462,
-     "flag": "solid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.1216
-    },
-    {
-     "race_id": "202612071709",
-     "rno": 9,
-     "deadline": "13:58",
-     "honmei_lane": 1,
-     "honmei_prob": 0.724,
-     "flag": "solid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.1134
-    },
-    {
-     "race_id": "202612071710",
-     "rno": 10,
-     "deadline": "14:24",
-     "honmei_lane": 1,
-     "honmei_prob": 0.656,
-     "flag": "solid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.1151
-    },
-    {
-     "race_id": "202612071711",
-     "rno": 11,
-     "deadline": "14:57",
-     "honmei_lane": 1,
-     "honmei_prob": 0.6852,
+     "honmei_prob": 0.7209,
      "flag": "solid",
      "top1_combo": "1-2-5",
-     "top1_prob": 0.0879
+     "top1_prob": 0.1099
     },
     {
-     "race_id": "202612071712",
-     "rno": 12,
-     "deadline": "15:35",
+     "race_id": "202612081508",
+     "rno": 8,
+     "deadline": "18:33",
      "honmei_lane": 1,
-     "honmei_prob": 0.6692,
+     "honmei_prob": 0.666,
+     "flag": "solid",
+     "top1_combo": "1-2-4",
+     "top1_prob": 0.1202
+    },
+    {
+     "race_id": "202612081509",
+     "rno": 9,
+     "deadline": "19:04",
+     "honmei_lane": 1,
+     "honmei_prob": 0.6786,
      "flag": "solid",
      "top1_combo": "1-3-2",
-     "top1_prob": 0.078
+     "top1_prob": 0.1353
+    },
+    {
+     "race_id": "202612081510",
+     "rno": 10,
+     "deadline": "19:36",
+     "honmei_lane": 1,
+     "honmei_prob": 0.6087,
+     "flag": "solid",
+     "top1_combo": "1-3-2",
+     "top1_prob": 0.0911
+    },
+    {
+     "race_id": "202612081511",
+     "rno": 11,
+     "deadline": "20:07",
+     "honmei_lane": 1,
+     "honmei_prob": 0.6391,
+     "flag": "solid",
+     "top1_combo": "1-2-4",
+     "top1_prob": 0.0968
+    },
+    {
+     "race_id": "202612081512",
+     "rno": 12,
+     "deadline": "20:38",
+     "honmei_lane": 1,
+     "honmei_prob": 0.7489,
+     "flag": "solid",
+     "top1_combo": "1-2-3",
+     "top1_prob": 0.1476
     }
    ]
   },
@@ -1014,124 +1014,250 @@
    "name": "徳山",
    "races": [
     {
-     "race_id": "202612071801",
+     "race_id": "202612081801",
      "rno": 1,
      "deadline": "10:37",
      "honmei_lane": 1,
-     "honmei_prob": 0.6075,
+     "honmei_prob": 0.6749,
      "flag": "solid",
-     "top1_combo": "1-3-5",
-     "top1_prob": 0.0649
+     "top1_combo": "1-2-4",
+     "top1_prob": 0.0764
     },
     {
-     "race_id": "202612071802",
+     "race_id": "202612081802",
      "rno": 2,
      "deadline": "11:06",
      "honmei_lane": 1,
-     "honmei_prob": 0.5897,
+     "honmei_prob": 0.5978,
      "flag": "solid",
-     "top1_combo": "1-2-4",
-     "top1_prob": 0.0495
+     "top1_combo": "1-3-2",
+     "top1_prob": 0.0673
     },
     {
-     "race_id": "202612071803",
+     "race_id": "202612081803",
      "rno": 3,
      "deadline": "11:35",
      "honmei_lane": 1,
-     "honmei_prob": 0.587,
+     "honmei_prob": 0.6499,
      "flag": "solid",
-     "top1_combo": "1-3-4",
-     "top1_prob": 0.0527
+     "top1_combo": "1-4-3",
+     "top1_prob": 0.0594
     },
     {
-     "race_id": "202612071804",
+     "race_id": "202612081804",
      "rno": 4,
      "deadline": "12:05",
      "honmei_lane": 1,
-     "honmei_prob": 0.6874,
+     "honmei_prob": 0.5873,
      "flag": "solid",
-     "top1_combo": "1-2-4",
-     "top1_prob": 0.0713
+     "top1_combo": "1-3-4",
+     "top1_prob": 0.0561
     },
     {
-     "race_id": "202612071805",
+     "race_id": "202612081805",
      "rno": 5,
      "deadline": "12:35",
      "honmei_lane": 1,
-     "honmei_prob": 0.6371,
-     "flag": "solid",
+     "honmei_prob": 0.542,
+     "flag": "mid",
      "top1_combo": "1-2-4",
-     "top1_prob": 0.0596
+     "top1_prob": 0.0709
     },
     {
-     "race_id": "202612071806",
+     "race_id": "202612081806",
      "rno": 6,
      "deadline": "13:05",
      "honmei_lane": 1,
-     "honmei_prob": 0.5886,
-     "flag": "solid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.0619
-    },
-    {
-     "race_id": "202612071807",
-     "rno": 7,
-     "deadline": "13:36",
-     "honmei_lane": 1,
-     "honmei_prob": 0.6584,
+     "honmei_prob": 0.5712,
      "flag": "solid",
      "top1_combo": "1-3-4",
-     "top1_prob": 0.0701
+     "top1_prob": 0.07
     },
     {
-     "race_id": "202612071808",
-     "rno": 8,
-     "deadline": "14:07",
+     "race_id": "202612081807",
+     "rno": 7,
+     "deadline": "13:35",
      "honmei_lane": 1,
-     "honmei_prob": 0.5729,
+     "honmei_prob": 0.6048,
      "flag": "solid",
      "top1_combo": "1-2-4",
-     "top1_prob": 0.0451
+     "top1_prob": 0.0493
     },
     {
-     "race_id": "202612071809",
+     "race_id": "202612081808",
+     "rno": 8,
+     "deadline": "14:06",
+     "honmei_lane": 1,
+     "honmei_prob": 0.5804,
+     "flag": "solid",
+     "top1_combo": "1-4-2",
+     "top1_prob": 0.0508
+    },
+    {
+     "race_id": "202612081809",
      "rno": 9,
-     "deadline": "14:38",
+     "deadline": "14:37",
      "honmei_lane": 1,
-     "honmei_prob": 0.6047,
+     "honmei_prob": 0.5923,
      "flag": "solid",
-     "top1_combo": "1-3-4",
-     "top1_prob": 0.0554
+     "top1_combo": "1-3-5",
+     "top1_prob": 0.0492
     },
     {
-     "race_id": "202612071810",
+     "race_id": "202612081810",
      "rno": 10,
-     "deadline": "15:11",
+     "deadline": "15:10",
      "honmei_lane": 1,
-     "honmei_prob": 0.5961,
+     "honmei_prob": 0.6674,
      "flag": "solid",
      "top1_combo": "1-2-3",
-     "top1_prob": 0.0876
+     "top1_prob": 0.0763
     },
     {
-     "race_id": "202612071811",
+     "race_id": "202612081811",
      "rno": 11,
-     "deadline": "15:44",
+     "deadline": "15:43",
      "honmei_lane": 1,
-     "honmei_prob": 0.6716,
+     "honmei_prob": 0.6857,
      "flag": "solid",
      "top1_combo": "1-2-3",
-     "top1_prob": 0.0877
+     "top1_prob": 0.0911
     },
     {
-     "race_id": "202612071812",
+     "race_id": "202612081812",
      "rno": 12,
      "deadline": "16:20",
      "honmei_lane": 1,
-     "honmei_prob": 0.7338,
+     "honmei_prob": 0.675,
      "flag": "solid",
      "top1_combo": "1-2-3",
-     "top1_prob": 0.0935
+     "top1_prob": 0.0862
+    }
+   ]
+  },
+  {
+   "jcd": "19",
+   "name": "下関",
+   "races": [
+    {
+     "race_id": "202612081901",
+     "rno": 1,
+     "deadline": "15:18",
+     "honmei_lane": 1,
+     "honmei_prob": 0.5723,
+     "flag": "solid",
+     "top1_combo": "1-3-4",
+     "top1_prob": 0.0946
+    },
+    {
+     "race_id": "202612081902",
+     "rno": 2,
+     "deadline": "15:41",
+     "honmei_lane": 1,
+     "honmei_prob": 0.4748,
+     "flag": "mid",
+     "top1_combo": "1-2-6",
+     "top1_prob": 0.0878
+    },
+    {
+     "race_id": "202612081903",
+     "rno": 3,
+     "deadline": "16:06",
+     "honmei_lane": 1,
+     "honmei_prob": 0.4808,
+     "flag": "mid",
+     "top1_combo": "1-3-5",
+     "top1_prob": 0.0547
+    },
+    {
+     "race_id": "202612081904",
+     "rno": 4,
+     "deadline": "16:35",
+     "honmei_lane": 2,
+     "honmei_prob": 0.3092,
+     "flag": "mid",
+     "top1_combo": "2-3-5",
+     "top1_prob": 0.0495
+    },
+    {
+     "race_id": "202612081905",
+     "rno": 5,
+     "deadline": "17:01",
+     "honmei_lane": 1,
+     "honmei_prob": 0.7307,
+     "flag": "solid",
+     "top1_combo": "1-2-4",
+     "top1_prob": 0.1136
+    },
+    {
+     "race_id": "202612081906",
+     "rno": 6,
+     "deadline": "17:28",
+     "honmei_lane": 1,
+     "honmei_prob": 0.4116,
+     "flag": "mid",
+     "top1_combo": "1-3-5",
+     "top1_prob": 0.0858
+    },
+    {
+     "race_id": "202612081907",
+     "rno": 7,
+     "deadline": "17:55",
+     "honmei_lane": 1,
+     "honmei_prob": 0.4072,
+     "flag": "mid",
+     "top1_combo": "1-3-5",
+     "top1_prob": 0.0669
+    },
+    {
+     "race_id": "202612081908",
+     "rno": 8,
+     "deadline": "18:23",
+     "honmei_lane": 1,
+     "honmei_prob": 0.6562,
+     "flag": "solid",
+     "top1_combo": "1-2-5",
+     "top1_prob": 0.1069
+    },
+    {
+     "race_id": "202612081909",
+     "rno": 9,
+     "deadline": "18:54",
+     "honmei_lane": 1,
+     "honmei_prob": 0.6504,
+     "flag": "solid",
+     "top1_combo": "1-3-5",
+     "top1_prob": 0.0963
+    },
+    {
+     "race_id": "202612081910",
+     "rno": 10,
+     "deadline": "19:25",
+     "honmei_lane": 1,
+     "honmei_prob": 0.7175,
+     "flag": "solid",
+     "top1_combo": "1-2-4",
+     "top1_prob": 0.1865
+    },
+    {
+     "race_id": "202612081911",
+     "rno": 11,
+     "deadline": "19:58",
+     "honmei_lane": 1,
+     "honmei_prob": 0.765,
+     "flag": "solid",
+     "top1_combo": "1-2-3",
+     "top1_prob": 0.1179
+    },
+    {
+     "race_id": "202612081912",
+     "rno": 12,
+     "deadline": "20:30",
+     "honmei_lane": 1,
+     "honmei_prob": 0.7199,
+     "flag": "solid",
+     "top1_combo": "1-2-3",
+     "top1_prob": 0.1016
     }
    ]
   },
@@ -1140,250 +1266,124 @@
    "name": "福岡",
    "races": [
     {
-     "race_id": "202612072201",
+     "race_id": "202612082201",
      "rno": 1,
      "deadline": "10:47",
      "honmei_lane": 1,
-     "honmei_prob": 0.7591,
+     "honmei_prob": 0.6414,
      "flag": "solid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.1237
+     "top1_combo": "1-2-4",
+     "top1_prob": 0.0936
     },
     {
-     "race_id": "202612072202",
+     "race_id": "202612082202",
      "rno": 2,
-     "deadline": "11:14",
+     "deadline": "11:16",
      "honmei_lane": 1,
-     "honmei_prob": 0.5633,
+     "honmei_prob": 0.5999,
      "flag": "solid",
-     "top1_combo": "1-3-4",
-     "top1_prob": 0.0898
+     "top1_combo": "1-4-5",
+     "top1_prob": 0.0953
     },
     {
-     "race_id": "202612072203",
+     "race_id": "202612082203",
      "rno": 3,
-     "deadline": "11:43",
+     "deadline": "11:46",
      "honmei_lane": 1,
-     "honmei_prob": 0.4228,
+     "honmei_prob": 0.4059,
      "flag": "mid",
-     "top1_combo": "1-3-2",
-     "top1_prob": 0.0968
-    },
-    {
-     "race_id": "202612072204",
-     "rno": 4,
-     "deadline": "12:13",
-     "honmei_lane": 1,
-     "honmei_prob": 0.5832,
-     "flag": "solid",
      "top1_combo": "1-3-5",
-     "top1_prob": 0.0838
+     "top1_prob": 0.0801
     },
     {
-     "race_id": "202612072205",
-     "rno": 5,
-     "deadline": "12:41",
+     "race_id": "202612082204",
+     "rno": 4,
+     "deadline": "12:14",
      "honmei_lane": 1,
-     "honmei_prob": 0.3957,
+     "honmei_prob": 0.4396,
      "flag": "mid",
      "top1_combo": "1-2-5",
-     "top1_prob": 0.0563
+     "top1_prob": 0.0972
     },
     {
-     "race_id": "202612072206",
+     "race_id": "202612082205",
+     "rno": 5,
+     "deadline": "12:52",
+     "honmei_lane": 1,
+     "honmei_prob": 0.4856,
+     "flag": "mid",
+     "top1_combo": "1-2-5",
+     "top1_prob": 0.0861
+    },
+    {
+     "race_id": "202612082206",
      "rno": 6,
-     "deadline": "13:14",
-     "honmei_lane": 4,
-     "honmei_prob": 0.2773,
-     "flag": "rough",
-     "top1_combo": "2-3-4",
-     "top1_prob": 0.0733
+     "deadline": "13:21",
+     "honmei_lane": 1,
+     "honmei_prob": 0.5275,
+     "flag": "mid",
+     "top1_combo": "1-2-5",
+     "top1_prob": 0.0858
     },
     {
-     "race_id": "202612072207",
+     "race_id": "202612082207",
      "rno": 7,
-     "deadline": "13:44",
-     "honmei_lane": 2,
-     "honmei_prob": 0.3453,
-     "flag": "mid",
-     "top1_combo": "1-2-4",
-     "top1_prob": 0.0543
+     "deadline": "13:52",
+     "honmei_lane": 1,
+     "honmei_prob": 0.6567,
+     "flag": "solid",
+     "top1_combo": "1-2-3",
+     "top1_prob": 0.1184
     },
     {
-     "race_id": "202612072208",
+     "race_id": "202612082208",
      "rno": 8,
-     "deadline": "14:14",
-     "honmei_lane": 2,
-     "honmei_prob": 0.3922,
-     "flag": "mid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.0811
+     "deadline": "14:22",
+     "honmei_lane": 1,
+     "honmei_prob": 0.675,
+     "flag": "solid",
+     "top1_combo": "1-4-2",
+     "top1_prob": 0.0948
     },
     {
-     "race_id": "202612072209",
+     "race_id": "202612082209",
      "rno": 9,
-     "deadline": "14:44",
+     "deadline": "14:52",
      "honmei_lane": 1,
-     "honmei_prob": 0.5325,
-     "flag": "mid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.1018
-    },
-    {
-     "race_id": "202612072210",
-     "rno": 10,
-     "deadline": "15:18",
-     "honmei_lane": 1,
-     "honmei_prob": 0.6165,
+     "honmei_prob": 0.6771,
      "flag": "solid",
      "top1_combo": "1-2-4",
-     "top1_prob": 0.0898
+     "top1_prob": 0.0802
     },
     {
-     "race_id": "202612072211",
-     "rno": 11,
-     "deadline": "15:53",
+     "race_id": "202612082210",
+     "rno": 10,
+     "deadline": "15:33",
      "honmei_lane": 1,
-     "honmei_prob": 0.6058,
+     "honmei_prob": 0.4427,
+     "flag": "mid",
+     "top1_combo": "1-2-3",
+     "top1_prob": 0.0638
+    },
+    {
+     "race_id": "202612082211",
+     "rno": 11,
+     "deadline": "16:03",
+     "honmei_lane": 1,
+     "honmei_prob": 0.6357,
      "flag": "solid",
      "top1_combo": "1-2-3",
-     "top1_prob": 0.1321
+     "top1_prob": 0.1034
     },
     {
-     "race_id": "202612072212",
+     "race_id": "202612082212",
      "rno": 12,
      "deadline": "16:30",
      "honmei_lane": 1,
-     "honmei_prob": 0.7195,
-     "flag": "solid",
-     "top1_combo": "1-2-4",
-     "top1_prob": 0.0931
-    }
-   ]
-  },
-  {
-   "jcd": "24",
-   "name": "大村",
-   "races": [
-    {
-     "race_id": "202612072401",
-     "rno": 1,
-     "deadline": "15:16",
-     "honmei_lane": 1,
-     "honmei_prob": 0.6515,
+     "honmei_prob": 0.7478,
      "flag": "solid",
      "top1_combo": "1-2-3",
-     "top1_prob": 0.0711
-    },
-    {
-     "race_id": "202612072402",
-     "rno": 2,
-     "deadline": "15:40",
-     "honmei_lane": 1,
-     "honmei_prob": 0.7268,
-     "flag": "solid",
-     "top1_combo": "1-2-4",
-     "top1_prob": 0.0522
-    },
-    {
-     "race_id": "202612072403",
-     "rno": 3,
-     "deadline": "16:15",
-     "honmei_lane": 1,
-     "honmei_prob": 0.3935,
-     "flag": "mid",
-     "top1_combo": "1-3-2",
-     "top1_prob": 0.0672
-    },
-    {
-     "race_id": "202612072404",
-     "rno": 4,
-     "deadline": "16:43",
-     "honmei_lane": 1,
-     "honmei_prob": 0.6155,
-     "flag": "solid",
-     "top1_combo": "1-2-3",
-     "top1_prob": 0.1323
-    },
-    {
-     "race_id": "202612072405",
-     "rno": 5,
-     "deadline": "17:10",
-     "honmei_lane": 1,
-     "honmei_prob": 0.6421,
-     "flag": "solid",
-     "top1_combo": "1-2-6",
-     "top1_prob": 0.0732
-    },
-    {
-     "race_id": "202612072406",
-     "rno": 6,
-     "deadline": "17:37",
-     "honmei_lane": 1,
-     "honmei_prob": 0.7495,
-     "flag": "solid",
-     "top1_combo": "1-3-6",
-     "top1_prob": 0.0865
-    },
-    {
-     "race_id": "202612072407",
-     "rno": 7,
-     "deadline": "18:04",
-     "honmei_lane": 1,
-     "honmei_prob": 0.7165,
-     "flag": "solid",
-     "top1_combo": "1-4-5",
-     "top1_prob": 0.1175
-    },
-    {
-     "race_id": "202612072408",
-     "rno": 8,
-     "deadline": "18:33",
-     "honmei_lane": 1,
-     "honmei_prob": 0.7897,
-     "flag": "solid",
-     "top1_combo": "1-2-4",
-     "top1_prob": 0.1409
-    },
-    {
-     "race_id": "202612072409",
-     "rno": 9,
-     "deadline": "19:04",
-     "honmei_lane": 1,
-     "honmei_prob": 0.7601,
-     "flag": "solid",
-     "top1_combo": "1-3-4",
-     "top1_prob": 0.128
-    },
-    {
-     "race_id": "202612072410",
-     "rno": 10,
-     "deadline": "19:36",
-     "honmei_lane": 1,
-     "honmei_prob": 0.69,
-     "flag": "solid",
-     "top1_combo": "1-3-4",
-     "top1_prob": 0.0773
-    },
-    {
-     "race_id": "202612072411",
-     "rno": 11,
-     "deadline": "20:07",
-     "honmei_lane": 1,
-     "honmei_prob": 0.7056,
-     "flag": "solid",
-     "top1_combo": "1-2-4",
-     "top1_prob": 0.111
-    },
-    {
-     "race_id": "202612072412",
-     "rno": 12,
-     "deadline": "20:38",
-     "honmei_lane": 1,
-     "honmei_prob": 0.7567,
-     "flag": "solid",
-     "top1_combo": "1-2-4",
-     "top1_prob": 0.0635
+     "top1_prob": 0.1061
     }
    ]
   }
