@@ -218,6 +218,18 @@
    "live_top10_hit": true
   },
   {
+   "race_id": "202612090807",
+   "venue": "常滑",
+   "rno": 7,
+   "combo": "1-5-3",
+   "payout": 2800,
+   "hit": true,
+   "model_rank": 11,
+   "prediction_phase": "morning",
+   "live_top10_rank": null,
+   "live_top10_hit": false
+  },
+  {
    "race_id": "202612091001",
    "venue": "三国",
    "rno": 1,
@@ -324,6 +336,18 @@
    "prediction_phase": "morning",
    "live_top10_rank": null,
    "live_top10_hit": false
+  },
+  {
+   "race_id": "202612091010",
+   "venue": "三国",
+   "rno": 10,
+   "combo": "1-2-4",
+   "payout": 1650,
+   "hit": true,
+   "model_rank": 1,
+   "prediction_phase": "morning",
+   "live_top10_rank": 1,
+   "live_top10_hit": true
   },
   {
    "race_id": "202612091301",
@@ -578,5 +602,5 @@
    "live_top10_hit": false
   }
  ],
- "updated": "13:06:10"
+ "updated": "13:18:15"
 }
