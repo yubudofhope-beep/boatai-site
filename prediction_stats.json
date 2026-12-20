@@ -38874,5 +38874,339 @@
    }
   },
   "missing_sources": []
+ },
+ {
+  "date": "20261220",
+  "stats": {
+   "morning": {
+    "1": {
+     "races": 168,
+     "points": 168,
+     "hits": 22,
+     "hit_races": 22,
+     "hit_rate": 13.095238095238095,
+     "ticket_hit_rate": 13.095238095238095,
+     "invest_yen": 16800,
+     "payout_yen": 18280,
+     "refund_yen": 500,
+     "return_yen": 18780,
+     "roi_pct": 111.78571428571429,
+     "profit_yen": 1980
+    },
+    "3": {
+     "races": 168,
+     "points": 504,
+     "hits": 50,
+     "hit_races": 50,
+     "hit_rate": 29.761904761904763,
+     "ticket_hit_rate": 9.920634920634921,
+     "invest_yen": 50400,
+     "payout_yen": 51530,
+     "refund_yen": 1300,
+     "return_yen": 52830,
+     "roi_pct": 104.82142857142857,
+     "profit_yen": 2430
+    },
+    "5": {
+     "races": 168,
+     "points": 840,
+     "hits": 69,
+     "hit_races": 69,
+     "hit_rate": 41.07142857142857,
+     "ticket_hit_rate": 8.214285714285714,
+     "invest_yen": 84000,
+     "payout_yen": 86900,
+     "refund_yen": 2100,
+     "return_yen": 89000,
+     "roi_pct": 105.95238095238095,
+     "profit_yen": 5000
+    },
+    "10": {
+     "races": 168,
+     "points": 1680,
+     "hits": 94,
+     "hit_races": 94,
+     "hit_rate": 55.95238095238095,
+     "ticket_hit_rate": 5.595238095238095,
+     "invest_yen": 168000,
+     "payout_yen": 142850,
+     "refund_yen": 4000,
+     "return_yen": 146850,
+     "roi_pct": 87.41071428571429,
+     "profit_yen": -21150
+    },
+    "20": {
+     "races": 168,
+     "points": 3360,
+     "hits": 116,
+     "hit_races": 116,
+     "hit_rate": 69.04761904761905,
+     "ticket_hit_rate": 3.4523809523809526,
+     "invest_yen": 336000,
+     "payout_yen": 230210,
+     "refund_yen": 7300,
+     "return_yen": 237510,
+     "roi_pct": 70.6875,
+     "profit_yen": -98490
+    }
+   },
+   "live": {
+    "1": {
+     "races": 167,
+     "points": 167,
+     "hits": 24,
+     "hit_races": 24,
+     "hit_rate": 14.37125748502994,
+     "ticket_hit_rate": 14.37125748502994,
+     "invest_yen": 16700,
+     "payout_yen": 20740,
+     "refund_yen": 300,
+     "return_yen": 21040,
+     "roi_pct": 125.9880239520958,
+     "profit_yen": 4340
+    },
+    "3": {
+     "races": 167,
+     "points": 501,
+     "hits": 45,
+     "hit_races": 45,
+     "hit_rate": 26.94610778443114,
+     "ticket_hit_rate": 8.982035928143713,
+     "invest_yen": 50100,
+     "payout_yen": 44740,
+     "refund_yen": 1000,
+     "return_yen": 45740,
+     "roi_pct": 91.29740518962076,
+     "profit_yen": -4360
+    },
+    "5": {
+     "races": 167,
+     "points": 835,
+     "hits": 70,
+     "hit_races": 70,
+     "hit_rate": 41.91616766467066,
+     "ticket_hit_rate": 8.383233532934131,
+     "invest_yen": 83500,
+     "payout_yen": 82820,
+     "refund_yen": 1700,
+     "return_yen": 84520,
+     "roi_pct": 101.22155688622755,
+     "profit_yen": 1020
+    },
+    "10": {
+     "races": 167,
+     "points": 1670,
+     "hits": 90,
+     "hit_races": 90,
+     "hit_rate": 53.89221556886228,
+     "ticket_hit_rate": 5.389221556886228,
+     "invest_yen": 167000,
+     "payout_yen": 130320,
+     "refund_yen": 2900,
+     "return_yen": 133220,
+     "roi_pct": 79.77245508982035,
+     "profit_yen": -33780
+    }
+   },
+   "paper_candidate_ev3": {
+    "3": {
+     "races": 20,
+     "points": 60,
+     "hits": 0,
+     "hit_races": 0,
+     "hit_rate": 0.0,
+     "ticket_hit_rate": 0.0,
+     "invest_yen": 6000,
+     "payout_yen": 0,
+     "refund_yen": 0,
+     "return_yen": 0,
+     "roi_pct": 0.0,
+     "profit_yen": -6000
+    }
+   },
+   "paper_candidate_top3": {
+    "3": {
+     "races": 20,
+     "points": 60,
+     "hits": 7,
+     "hit_races": 7,
+     "hit_rate": 35.0,
+     "ticket_hit_rate": 11.666666666666666,
+     "invest_yen": 6000,
+     "payout_yen": 5580,
+     "refund_yen": 0,
+     "return_yen": 5580,
+     "roi_pct": 93.0,
+     "profit_yen": -420
+    }
+   },
+   "paper_live_ev3": {
+    "3": {
+     "races": 20,
+     "points": 60,
+     "hits": 0,
+     "hit_races": 0,
+     "hit_rate": 0.0,
+     "ticket_hit_rate": 0.0,
+     "invest_yen": 6000,
+     "payout_yen": 0,
+     "refund_yen": 0,
+     "return_yen": 0,
+     "roi_pct": 0.0,
+     "profit_yen": -6000
+    }
+   },
+   "paper_live_top3": {
+    "3": {
+     "races": 20,
+     "points": 60,
+     "hits": 8,
+     "hit_races": 8,
+     "hit_rate": 40.0,
+     "ticket_hit_rate": 13.333333333333334,
+     "invest_yen": 6000,
+     "payout_yen": 6550,
+     "refund_yen": 0,
+     "return_yen": 6550,
+     "roi_pct": 109.16666666666667,
+     "profit_yen": 550
+    }
+   },
+   "paper_market_top3": {
+    "3": {
+     "races": 20,
+     "points": 60,
+     "hits": 6,
+     "hit_races": 6,
+     "hit_rate": 30.0,
+     "ticket_hit_rate": 10.0,
+     "invest_yen": 6000,
+     "payout_yen": 4090,
+     "refund_yen": 0,
+     "return_yen": 4090,
+     "roi_pct": 68.16666666666667,
+     "profit_yen": -1910
+    }
+   }
+  },
+  "paired": {
+   "morning": {
+    "1": {
+     "races": 167,
+     "points": 167,
+     "hits": 22,
+     "hit_races": 22,
+     "hit_rate": 13.173652694610778,
+     "ticket_hit_rate": 13.173652694610778,
+     "invest_yen": 16700,
+     "payout_yen": 18280,
+     "refund_yen": 500,
+     "return_yen": 18780,
+     "roi_pct": 112.45508982035928,
+     "profit_yen": 2080
+    },
+    "3": {
+     "races": 167,
+     "points": 501,
+     "hits": 50,
+     "hit_races": 50,
+     "hit_rate": 29.940119760479043,
+     "ticket_hit_rate": 9.980039920159681,
+     "invest_yen": 50100,
+     "payout_yen": 51530,
+     "refund_yen": 1300,
+     "return_yen": 52830,
+     "roi_pct": 105.44910179640719,
+     "profit_yen": 2730
+    },
+    "5": {
+     "races": 167,
+     "points": 835,
+     "hits": 69,
+     "hit_races": 69,
+     "hit_rate": 41.31736526946108,
+     "ticket_hit_rate": 8.263473053892216,
+     "invest_yen": 83500,
+     "payout_yen": 86900,
+     "refund_yen": 2100,
+     "return_yen": 89000,
+     "roi_pct": 106.58682634730539,
+     "profit_yen": 5500
+    },
+    "10": {
+     "races": 167,
+     "points": 1670,
+     "hits": 94,
+     "hit_races": 94,
+     "hit_rate": 56.287425149700596,
+     "ticket_hit_rate": 5.62874251497006,
+     "invest_yen": 167000,
+     "payout_yen": 142850,
+     "refund_yen": 4000,
+     "return_yen": 146850,
+     "roi_pct": 87.93413173652695,
+     "profit_yen": -20150
+    }
+   },
+   "live": {
+    "1": {
+     "races": 167,
+     "points": 167,
+     "hits": 24,
+     "hit_races": 24,
+     "hit_rate": 14.37125748502994,
+     "ticket_hit_rate": 14.37125748502994,
+     "invest_yen": 16700,
+     "payout_yen": 20740,
+     "refund_yen": 300,
+     "return_yen": 21040,
+     "roi_pct": 125.9880239520958,
+     "profit_yen": 4340
+    },
+    "3": {
+     "races": 167,
+     "points": 501,
+     "hits": 45,
+     "hit_races": 45,
+     "hit_rate": 26.94610778443114,
+     "ticket_hit_rate": 8.982035928143713,
+     "invest_yen": 50100,
+     "payout_yen": 44740,
+     "refund_yen": 1000,
+     "return_yen": 45740,
+     "roi_pct": 91.29740518962076,
+     "profit_yen": -4360
+    },
+    "5": {
+     "races": 167,
+     "points": 835,
+     "hits": 70,
+     "hit_races": 70,
+     "hit_rate": 41.91616766467066,
+     "ticket_hit_rate": 8.383233532934131,
+     "invest_yen": 83500,
+     "payout_yen": 82820,
+     "refund_yen": 1700,
+     "return_yen": 84520,
+     "roi_pct": 101.22155688622755,
+     "profit_yen": 1020
+    },
+    "10": {
+     "races": 167,
+     "points": 1670,
+     "hits": 90,
+     "hit_races": 90,
+     "hit_rate": 53.89221556886228,
+     "ticket_hit_rate": 5.389221556886228,
+     "invest_yen": 167000,
+     "payout_yen": 130320,
+     "refund_yen": 2900,
+     "return_yen": 133220,
+     "roi_pct": 79.77245508982035,
+     "profit_yen": -33780
+    }
+   }
+  },
+  "missing_sources": []
  }
 ]
